@@ -7,7 +7,7 @@
 **Baseline:** `v0.0.3`, validated source
 `a286544a670fb62f3b834217a7c4478a45cc1945`
 
-**Last reviewed:** 2026-10-18
+**Last reviewed:** 2026-12-03 (release process and 0.0.4 checkpoint)
 
 ## Purpose and interpretation
 
@@ -144,7 +144,7 @@ The following constraints apply across every milestone:
 | Release | Theme | Status |
 | --- | --- | --- |
 | 0.0.3 | CoreOS Foundation | Released and closed |
-| 0.0.4 | Podman Foundation | Planned |
+| 0.0.4 | Podman Foundation | Paused for [release review](../milestones/0.0.4-plan.md) |
 | 0.0.5 | Management Plane | Planned |
 | 0.0.6 | Workload Management | Planned |
 | 0.0.7 | Resource Management | Planned |
@@ -154,7 +154,9 @@ The following constraints apply across every milestone:
 
 Version numbers define dependency order, not calendar commitments. Each planned
 release requires its own reviewed contract, threat model, evidence plan and
-release authorization.
+release authorization. Before implementation, commit and review a version-specific
+Markdown roadmap using the [release roadmap template](release-roadmap-template.md).
+Use that roadmap for daily decisions; update it before acting on scope or gate changes.
 
 ## Milestone dependencies
 
@@ -204,7 +206,12 @@ milestones changes the meaning of that evidence.
 
 ## 0.0.4 — Podman Foundation
 
-**Status:** PLANNED
+**Status:** PAUSED FOR RELEASE REVIEW. See the [current milestone roadmap](../milestones/0.0.4-plan.md).
+
+First resolve the installed rootless startup failure on the existing candidate.
+Keep the initial target to one fixed management fixture. The prototype and
+lifecycle source tests do not count as installed acceptance. The [runtime and
+security contract](../contracts/0.0.4-podman-runtime.md) remains authoritative.
 
 ### Objective
 
