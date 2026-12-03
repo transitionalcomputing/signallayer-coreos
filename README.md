@@ -8,6 +8,12 @@ platform capabilities; flavors own applications and the user experience.
 > CoreOS should be invisible when it works, obvious when it fails, and trivial
 > to recover.
 
+## Roadmap and release planning
+
+- [SignalLayer OS roadmap to 0.1.0](docs/roadmap/roadmap-to-0.1.0.md)
+- [CoreOS 0.0.4 milestone and current review checkpoint](docs/milestones/0.0.4-plan.md)
+- [Required Markdown roadmap for new releases](docs/roadmap/release-roadmap-template.md)
+
 ## Developer Preview
 
 **SignalLayer CoreOS 0.0.3 is a Developer Preview, not a production-ready
